@@ -11,7 +11,19 @@ if (yearSpan) {
   yearSpan.textContent = new Date().getFullYear();
 }
 
-// ---------- 2. Membership form: show a thank-you message (Membership page) ----------
+// ---------- 2. Hamburger menu on small screens ----------
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
+
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", function () {
+    const isOpen = navLinks.classList.toggle("open");   // add or remove "open"
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
+  });
+}
+
+// ---------- 3. Membership form: show a thank-you message (Membership page) ----------
 const joinForm = document.getElementById("join-form");
 
 if (joinForm) {
