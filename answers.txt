@@ -113,10 +113,9 @@ CSC 114 Introduction to Web Development
 Extension challenges completed
   - Healthy weight range shown under the BMI result (bmi.html).
   - Thank-you message lists the classes the member ticked (main.js).
-  - Swahili greeting under the time-of-day greeting (Home page).
   - A fifth page, trainers.html, linked from the menu on every page.
     (Adding it meant editing every page's header and footer, which shows why
     copying the header into each page does not scale well.)
-  - Dark mode button that toggles a "dark" class and remembers the choice.
+  - Dark theme: the whole site uses a dark colour scheme (class "dark" on <html>).
   - Not moved: the BMI CSS and JavaScript stay internal on purpose, because
     the lab requires one example of internal CSS and internal JavaScript.

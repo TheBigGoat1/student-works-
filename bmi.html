@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="dark">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -17,7 +17,6 @@
 
   <!-- EXTERNAL CSS: one stylesheet shared by every page of the site -->
   <link rel="stylesheet" href="css/style.css">
-  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.classList.add("dark");</script>
 
   <!-- INTERNAL CSS: styles that only THIS page needs -->
   <style>
@@ -112,11 +111,6 @@
   <header class="site-header">
     <div class="container header-inner">
       <a href="index.html" class="logo" aria-label="StageFitness home"><span class="logo-mark" aria-hidden="true">SF</span><span>Stage<span class="accent">Fitness</span></span></a>
-
-      <div class="header-actions">
-        <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Switch to dark mode">&#9790;</button>
-        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-links">&#9776; Menu</button>
-      </div>
 
       <nav class="main-nav" aria-label="Main navigation">
         <ul id="nav-links" class="nav-links">

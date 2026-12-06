@@ -217,7 +217,7 @@ button {
   background-size: cover;
   background-position: center;
   color: #d6d9df;
-  padding: 6.5rem 0 0;
+  padding: 8rem 0;
 }
 
 .hero-content { max-width: 640px; }
@@ -1104,37 +1104,22 @@ html.dark .btn-light { background-color: var(--dark); color: #ffffff; }
 }
 
 @media (max-width: 760px) {
-  .menu-toggle {
-    display: block;            /* show the Menu button */
-  }
-
+  /* Small screens: the links sit in one row that scrolls sideways */
   .main-nav {
     width: 100%;
     order: 3;
     margin-left: 0;
   }
 
-  .header-actions {
-    order: 2;
-    margin-left: auto;
-  }
-
   .nav-links {
-    display: none;             /* hide the links until the button is clicked */
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0.3rem;
-    padding: 1rem 0 0.5rem;
+    overflow-x: auto;
+    padding: 0.6rem 0 0.2rem;
+    scrollbar-width: none;
   }
 
-  .nav-links.open {
-    display: flex;             /* JavaScript adds the class "open" */
-  }
+  .nav-links a { white-space: nowrap; padding: 0.4rem 0.8rem; }
 
-  .nav-links .nav-cta { margin: 0.4rem 0 0; text-align: center; }
-
-  .hero { padding-top: 4rem; }
-  .hero-stats { gap: 1.2rem 2rem; margin-top: 3rem; }
+  .hero { padding: 5rem 0; }
 
   .section { padding: 3.2rem 0; }
 

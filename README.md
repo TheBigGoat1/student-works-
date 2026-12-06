@@ -7,13 +7,13 @@ Built for the CSC 114 *Introduction to Web Development* lab with plain HTML, CSS
 
 | Page | File | Highlights |
 |---|---|---|
-| Home | `index.html` | Hero with time-of-day greeting, why join, class cards, testimonials, opening hours |
+| Home | `index.html` | Simple hero, why join, class cards, photo gallery, testimonials, opening hours |
 | Classes | `classes.html` | Weekly timetable (`colspan`, `rowspan`, `tfoot`), description, ordered and nested lists |
 | Membership | `membership.html` | Fees table, FAQ (`details`/`summary`), registration form with built-in validation |
 | BMI Calculator | `bmi.html` | Working BMI calculator with colour-coded result and healthy weight range |
 | Trainers | `trainers.html` | Extension challenge: a fifth page with three trainer `<article>` cards |
 
-Also included: a dark-mode toggle (remembered between visits), a Kiswahili greeting on the Home page, and `answers.txt` with the lab's review questions.
+The whole site uses a dark theme. Also included: `answers.txt` with the lab's review questions.
 
 ## The three ways of adding CSS and JavaScript
 
@@ -21,7 +21,7 @@ Also included: a dark-mode toggle (remembered between visits), a Kiswahili greet
 |---|---|---|
 | External | `css/style.css` on every page | `js/main.js` on every page |
 | Internal | `<style>` in `bmi.html` | `<script>` in `bmi.html` |
-| Inline | Offer banner (`index.html`), "Best value" cell (`membership.html`) | `onclick` on Back to top and BMI Clear buttons |
+| Inline | "Best value" cell (`membership.html`), 404 page | `onclick` on Back to top and BMI Clear buttons |
 
 ## Project structure
 
