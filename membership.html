@@ -17,6 +17,7 @@
 
   <!-- EXTERNAL CSS: one stylesheet shared by every page of the site -->
   <link rel="stylesheet" href="css/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.classList.add("dark");</script>
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to main content</a>
@@ -26,12 +27,16 @@
     <div class="container header-inner">
       <a href="index.html" class="logo" aria-label="StageFitness home"><span class="logo-mark" aria-hidden="true">SF</span><span>Stage<span class="accent">Fitness</span></span></a>
 
-      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-links">&#9776; Menu</button>
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Switch to dark mode">&#9790;</button>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-links">&#9776; Menu</button>
+      </div>
 
       <nav class="main-nav" aria-label="Main navigation">
         <ul id="nav-links" class="nav-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="classes.html">Classes</a></li>
+          <li><a href="trainers.html">Trainers</a></li>
           <li><a href="membership.html" class="active" aria-current="page">Membership</a></li>
           <li><a href="bmi.html">BMI Calculator</a></li>
           <li><a href="#join" class="nav-cta">Join now</a></li>
@@ -277,6 +282,7 @@
         <ul class="footer-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="classes.html">Classes &amp; timetable</a></li>
+          <li><a href="trainers.html">Trainers</a></li>
           <li><a href="membership.html">Membership</a></li>
           <li><a href="bmi.html">BMI Calculator</a></li>
         </ul>

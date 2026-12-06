@@ -12,11 +12,18 @@
   --dark-2: #1d222a;
   --light: #f6f7f9;            /* page background */
   --white: #ffffff;
+  --surface: #ffffff;           /* card and panel backgrounds */
   --text: #22252b;             /* main text colour */
   --muted: #5f6672;            /* secondary text */
   --border: #e4e7ec;
   --accent: #16a34a;           /* green for success */
   --danger: #dc2626;
+  --heading: #111418;           /* heading colour (changes in dark mode) */
+  --row-alt: #fafbfc;
+  --row-hover: #fff7e6;
+  --tfoot: #f3f4f6;
+  --input-bg: #fcfcfd;
+  --input-border: #cfd4dc;
 
   --radius: 12px;
   --radius-sm: 8px;
@@ -58,7 +65,7 @@ img {
 h1, h2, h3 {
   font-family: var(--font-head);
   line-height: 1.2;
-  color: var(--dark);
+  color: var(--heading);
   margin: 0 0 0.75rem;
 }
 
@@ -337,12 +344,12 @@ button {
 }
 
 .btn-outline:hover {
-  background-color: var(--white);
+  background-color: var(--surface);
   color: var(--dark);
 }
 
 .btn-light {
-  background-color: var(--white);
+  background-color: var(--surface);
   color: var(--primary-dark);
   box-shadow: none;
 }
@@ -358,7 +365,7 @@ button {
 }
 
 .section-alt {
-  background-color: var(--white);
+  background-color: var(--surface);
   border-top: 1px solid var(--border);
   border-bottom: 1px solid var(--border);
 }
@@ -452,7 +459,7 @@ figcaption {
   flex: 1 1 260px;
   display: flex;
   flex-direction: column;
-  background-color: var(--white);
+  background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   overflow: hidden;
@@ -510,7 +517,7 @@ figcaption {
 .quotes { display: grid; gap: 1.2rem; }
 
 .quote-card {
-  background-color: var(--white);
+  background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 1.5rem 1.6rem 1.2rem;
@@ -650,7 +657,7 @@ address {
 /* ---------- 7. Tables ---------- */
 .table-wrap {
   overflow-x: auto;            /* scroll sideways on small screens */
-  background-color: var(--white);
+  background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   box-shadow: var(--shadow-sm);
@@ -659,7 +666,7 @@ address {
 table {
   width: 100%;
   border-collapse: collapse;
-  background-color: var(--white);
+  background-color: var(--surface);
 }
 
 .timetable { min-width: 760px; }
@@ -690,23 +697,23 @@ thead th {
 
 tbody th {
   background-color: var(--primary-soft);
-  color: var(--dark);
+  color: var(--heading);
   font-weight: 600;
   white-space: nowrap;
 }
 
 tbody tr:nth-child(even) {
-  background-color: #fafbfc;
+  background-color: var(--row-alt);
 }
 
 tbody tr:hover {
-  background-color: #fff7e6;
+  background-color: var(--row-hover);
 }
 
 tfoot td {
   font-style: italic;
   color: var(--muted);
-  background-color: #f3f4f6;
+  background-color: var(--tfoot);
 }
 
 /* ---------- 8. Lists on the Classes page ---------- */
@@ -717,7 +724,7 @@ tfoot td {
 }
 
 .class-list div {
-  background-color: var(--white);
+  background-color: var(--surface);
   border: 1px solid var(--border);
   border-left: 4px solid var(--primary);
   border-radius: var(--radius-sm);
@@ -727,7 +734,7 @@ tfoot td {
 .class-list dt {
   font-family: var(--font-head);
   font-weight: 600;
-  color: var(--dark);
+  color: var(--heading);
 }
 
 .class-list dd {
@@ -764,7 +771,7 @@ tfoot td {
 }
 
 .bring-list {
-  background-color: var(--white);
+  background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 1rem 1rem 1rem 2.4rem;
@@ -778,7 +785,7 @@ tfoot td {
 .faq { max-width: 820px; }
 
 details {
-  background-color: var(--white);
+  background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 0;
@@ -831,7 +838,7 @@ details p {
 }
 
 form {
-  background-color: var(--white);
+  background-color: var(--surface);
   padding: 2rem;
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -877,9 +884,9 @@ select,
 textarea {
   width: 100%;
   padding: 0.7rem 0.85rem;
-  border: 1px solid #cfd4dc;
+  border: 1px solid var(--input-border);
   border-radius: var(--radius-sm);
-  background-color: #fcfcfd;
+  background-color: var(--input-bg);
   font: inherit;
   color: var(--text);
   transition: border-color 0.2s, box-shadow 0.2s;
@@ -891,7 +898,7 @@ textarea:focus {
   outline: none;
   border-color: var(--primary);
   box-shadow: 0 0 0 4px rgba(255, 90, 31, 0.18);
-  background-color: var(--white);
+  background-color: var(--surface);
 }
 
 input:user-invalid,
@@ -971,7 +978,7 @@ input[type="checkbox"] {
 }
 
 .side-card {
-  background-color: var(--white);
+  background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 1.6rem;
@@ -984,7 +991,121 @@ input[type="checkbox"] {
 .side-card .steps { margin-bottom: 0; }
 .side-card .steps li { color: var(--muted); }
 
-/* ---------- 11. Responsive design (small screens) ---------- */
+/* ---------- 11. Extensions: header actions, Swahili greeting, trainers ---------- */
+.main-nav { order: 1; margin-left: auto; }
+
+.header-actions {
+  order: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-left: 0.75rem;
+}
+
+.theme-toggle {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffd29b;
+  font-size: 1.15rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.14);
+  transform: rotate(-15deg);
+}
+
+.greeting-sw {
+  margin: 0.6rem 0 0;
+  color: #aab0ba;
+  font-style: italic;
+}
+
+.trainer-card .card-media {
+  display: grid;
+  place-items: center;
+  height: 210px;
+  background:
+    radial-gradient(circle at 30% 20%, rgba(255, 255, 255, 0.2), transparent 50%),
+    linear-gradient(135deg, var(--dark-2), var(--dark));
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), #ff8a3d);
+  color: var(--white);
+  font-family: var(--font-head);
+  font-size: 2.2rem;
+  font-weight: 800;
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.08);
+}
+
+.trainer-card .role {
+  color: var(--primary-dark);
+  font-weight: 600;
+  margin: -0.4rem 0 0.8rem;
+}
+
+.trainer-facts {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  border-top: 1px solid var(--border);
+}
+
+.trainer-facts li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.92rem;
+}
+
+.trainer-facts li span:first-child { color: var(--muted); }
+.trainer-facts li span:last-child { font-weight: 600; text-align: right; }
+
+/* ---------- 12. Dark mode (JavaScript toggles the "dark" class on <html>) ---------- */
+html.dark {
+  color-scheme: dark;
+  --light: #0e1116;
+  --surface: #171b22;
+  --text: #e4e7ec;
+  --muted: #a0a7b3;
+  --border: #2a313b;
+  --heading: #f3f4f6;
+  --primary-dark: #ff7a45;
+  --primary-soft: #3a2216;
+  --dark: #08090c;
+  --row-alt: #1b2028;
+  --row-hover: #2b2118;
+  --tfoot: #1d222a;
+  --input-bg: #11151b;
+  --input-border: #353c47;
+  --shadow: 0 18px 40px -18px rgba(0, 0, 0, 0.8);
+}
+
+html.dark .info-box,
+html.dark .site-footer { border-top: 1px solid var(--border); }
+
+html.dark .form-message { background-color: #12301f; color: #bbf7d0; }
+
+html.dark details[open] { border-color: #5a3420; }
+
+html.dark .btn-light { background-color: var(--dark); color: #ffffff; }
+
+/* ---------- 13. Responsive design (small screens) ---------- */
 @media (max-width: 900px) {
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .form-layout { grid-template-columns: 1fr; }
@@ -998,6 +1119,13 @@ input[type="checkbox"] {
 
   .main-nav {
     width: 100%;
+    order: 3;
+    margin-left: 0;
+  }
+
+  .header-actions {
+    order: 2;
+    margin-left: auto;
   }
 
   .nav-links {

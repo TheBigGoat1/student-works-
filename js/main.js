@@ -46,16 +46,45 @@ const greeting = document.getElementById("greeting");
 if (greeting) {
   const hour = new Date().getHours();   // 0 to 23
   let message;
+  let swahili;
 
   if (hour < 12) {
     message = "Good morning";
+    swahili = "Habari za asubuhi";
   } else if (hour < 17) {
     message = "Good afternoon";
+    swahili = "Habari za mchana";
   } else {
     message = "Good evening";
+    swahili = "Habari za jioni";
   }
 
   greeting.textContent = message + ", Comrade! Ready to train?";
+
+  // Extension: a second greeting line in Kiswahili
+  const greetingSw = document.getElementById("greeting-sw");
+  if (greetingSw) {
+    greetingSw.textContent = swahili + ", Comrade!";
+  }
+}
+
+// ---------- 5. Dark mode (all pages) ----------
+const themeButton = document.getElementById("theme-toggle");
+
+function showTheme(isDark) {
+  themeButton.setAttribute("aria-pressed", isDark);
+  themeButton.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+  themeButton.innerHTML = isDark ? "&#9728;" : "&#9790;";   // sun or moon
+}
+
+if (themeButton) {
+  showTheme(document.documentElement.classList.contains("dark"));
+
+  themeButton.addEventListener("click", function () {
+    const isDark = document.documentElement.classList.toggle("dark");
+    localStorage.setItem("theme", isDark ? "dark" : "light");
+    showTheme(isDark);
+  });
 }
 
 // ---------- 4. Membership form: show a thank-you message (Membership page) ----------

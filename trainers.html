@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet the StageFitness trainers: qualified coaches for HIIT, strength and group fitness.">
+  <meta name="theme-color" content="#111418">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="StageFitness | Our Trainers">
+  <meta property="og:description" content="Meet the coaches at the StageFitness student gym.">
+  <title>StageFitness | Trainers</title>
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap">
+
+  <!-- EXTERNAL CSS: one stylesheet shared by every page of the site -->
+  <link rel="stylesheet" href="css/style.css">
+  <script>if (localStorage.getItem("theme") === "dark") document.documentElement.classList.add("dark");</script>
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="StageFitness home"><span class="logo-mark" aria-hidden="true">SF</span><span>Stage<span class="accent">Fitness</span></span></a>
+
+      <div class="header-actions">
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false" aria-label="Switch to dark mode">&#9790;</button>
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-links">&#9776; Menu</button>
+      </div>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="classes.html">Classes</a></li>
+          <li><a href="trainers.html" class="active" aria-current="page">Trainers</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="bmi.html">BMI Calculator</a></li>
+          <li><a href="membership.html#join" class="nav-cta">Join now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main id="main">
+
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span aria-current="page">Trainers</span></nav>
+        <h1>Meet our trainers</h1>
+        <p>Qualified, friendly coaches who know what student life is like.</p>
+      </div>
+    </section>
+
+    <!-- Trainer cards: one <article> per trainer -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">The team</p>
+          <h2>Coaches who train with you</h2>
+          <p>Every new member gets a free induction session with one of our trainers. Ask at the front desk to book.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="card trainer-card">
+            <div class="card-media">
+              <span class="avatar" aria-hidden="true">BO</span>
+            </div>
+            <div class="card-body">
+              <h3>Brian Otieno</h3>
+              <p class="role">Head Coach &middot; Strength</p>
+              <p>Final-year Sports Science student and certified strength coach. Brian runs Strength Basics and the Wednesday Strength Clinic.</p>
+              <ul class="trainer-facts">
+                <li><span>Speciality</span><span>Strength &amp; technique</span></li>
+                <li><span>Classes</span><span>Strength Basics, Clinic</span></li>
+                <li><span>Experience</span><span>5 years</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card trainer-card">
+            <div class="card-media">
+              <span class="avatar" aria-hidden="true">MW</span>
+            </div>
+            <div class="card-body">
+              <h3>Mercy Wambui</h3>
+              <p class="role">Group Fitness Lead</p>
+              <p>Mercy brings the energy to Zumba, Aerobics and Yoga. She is known for making first-timers feel welcome from the first song.</p>
+              <ul class="trainer-facts">
+                <li><span>Speciality</span><span>Dance &amp; mobility</span></li>
+                <li><span>Classes</span><span>Zumba, Aerobics, Yoga</span></li>
+                <li><span>Experience</span><span>4 years</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card trainer-card">
+            <div class="card-media">
+              <span class="avatar" aria-hidden="true">KM</span>
+            </div>
+            <div class="card-body">
+              <h3>Kevin Mutua</h3>
+              <p class="role">Conditioning Coach</p>
+              <p>Kevin leads the early-morning HIIT and Spinning sessions and the Saturday Campus Fun Run. Perfect if you want to build stamina.</p>
+              <ul class="trainer-facts">
+                <li><span>Speciality</span><span>HIIT &amp; cardio</span></li>
+                <li><span>Classes</span><span>HIIT, Spinning, Boxing</span></li>
+                <li><span>Experience</span><span>3 years</span></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="container">
+      <div class="cta-band">
+        <div>
+          <h2>Book your free induction</h2>
+          <p>Register online, then pick a time with any of our trainers at the front desk.</p>
+        </div>
+        <a href="membership.html#join" class="btn btn-light">Register now</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true">SF</span><span>Stage<span class="accent">Fitness</span></span></a>
+        <p>The student gym at Moi University Main Campus. Train hard, study smart.</p>
+      </div>
+      <div>
+        <h3>Visit us</h3>
+        <address>
+          Next to the Students' Centre<br>
+          Moi University Main Campus, Kesses<br>
+          Phone: <a href="tel:+254700000000">0700 000 000</a><br>
+          Email: <a href="mailto:stagefitnessmoi@gmail.com">stagefitnessmoi@gmail.com</a>
+        </address>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="classes.html">Classes &amp; timetable</a></li>
+          <li><a href="trainers.html">Trainers</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="bmi.html">BMI Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Opening hours</h3>
+        <ul class="footer-links">
+          <li>Mon - Fri: 5:30 AM - 9:30 PM</li>
+          <li>Saturday: 6:00 AM - 6:00 PM</li>
+          <li>Sunday: 2:00 PM - 6:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="copyright">&copy; <span id="year">2026</span> StageFitness, Moi University.</p>
+      <!-- INLINE JAVASCRIPT: code written inside an HTML attribute -->
+      <button type="button" class="top-btn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });">Back to top &uarr;</button>
+    </div>
+  </footer>
+
+  <!-- EXTERNAL JAVASCRIPT: loaded at the end so the HTML above already exists -->
+  <script src="js/main.js"></script>
+</body>
+</html>

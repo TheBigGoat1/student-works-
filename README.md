@@ -11,6 +11,9 @@ Built for the CSC 114 *Introduction to Web Development* lab with plain HTML, CSS
 | Classes | `classes.html` | Weekly timetable (`colspan`, `rowspan`, `tfoot`), description, ordered and nested lists |
 | Membership | `membership.html` | Fees table, FAQ (`details`/`summary`), registration form with built-in validation |
 | BMI Calculator | `bmi.html` | Working BMI calculator with colour-coded result and healthy weight range |
+| Trainers | `trainers.html` | Extension challenge: a fifth page with three trainer `<article>` cards |
+
+Also included: a dark-mode toggle (remembered between visits), a Kiswahili greeting on the Home page, and `answers.txt` with the lab's review questions.
 
 ## The three ways of adding CSS and JavaScript
 
@@ -23,7 +26,8 @@ Built for the CSC 114 *Introduction to Web Development* lab with plain HTML, CSS
 ## Project structure
 
 ```
-index.html  classes.html  membership.html  bmi.html  404.html
+index.html  classes.html  trainers.html  membership.html  bmi.html  404.html
+answers.txt  (review questions)
 css/style.css
 js/main.js
 images/      (Unsplash photos, Unsplash License)

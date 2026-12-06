@@ -1,0 +1,122 @@
+StageFitness Lab - Review questions
+CSC 114 Introduction to Web Development
+====================================================================
+
+1. Name the three ways of adding CSS to a page. Give one advantage and one
+   disadvantage of each.
+
+   External (a separate .css file linked with <link>):
+     + One file styles every page, and the browser caches it.
+     - Needs an extra file and request; a wrong path breaks all the styling.
+   Internal (a <style> element in the <head>):
+     + Good for styles only one page needs (e.g. the BMI card), no extra file.
+     - Cannot be reused by other pages; it must be copied to each page.
+   Inline (a style="..." attribute on one element):
+     + Quick for a one-off or a test; it wins over stylesheet rules.
+     - Mixes content with presentation, cannot be reused, hard to maintain.
+
+2. The offer banner has an inline background colour, and a rule in style.css
+   also sets its background colour. Which one wins, and why?
+
+   The inline style wins. Inline styles have a higher priority (specificity)
+   than any selector in a stylesheet, so they override the external rule.
+
+3. Why do we write ../images/hero.jpg in style.css but images/hero.jpg in
+   index.html?
+
+   Relative paths are worked out from the file that contains them.
+   index.html is in the main folder, so images/ is right next to it.
+   style.css is inside the css/ folder, so it must first go up one level
+   with ../ before going into images/.
+
+4. What is the difference between <section>, <article> and <aside>?
+   Give an example of each from the StageFitness site.
+
+   <section> groups related content under a heading, e.g. the
+     "Why train at StageFitness?" section on the Home page.
+   <article> is content that makes sense on its own, e.g. each class card
+     (HIIT, Group Fitness, Strength Training) or each trainer card.
+   <aside> is related but separate side content, e.g. the
+     "Opening hours" box on the Home page.
+
+5. In the timetable, why does the 6:00 PM row have only five <td> cells when
+   the 6:00 AM row has six?
+
+   The Wednesday "Strength Clinic" cell in the 5:00 PM row has rowspan="2",
+   so it also fills the Wednesday cell of the 6:00 PM row. That row therefore
+   needs one fewer <td>.
+
+6. What is the difference between an id and a class? Which one did we use for
+   menu-toggle, and why?
+
+   An id must be unique on a page and names exactly one element. A class can
+   be used on many elements, and an element can have several classes.
+   menu-toggle has both: id="menu-toggle" so JavaScript can find that one
+   button with getElementById, and class="menu-toggle" so CSS can style it.
+
+7. Why must the for attribute of a <label> match the id of its input?
+   Name two benefits.
+
+   It connects the label to its control.
+   - Clicking the label puts the cursor in (or ticks) the control, which gives
+     a bigger target to click.
+   - Screen readers read the label aloud when the control gets focus, so blind
+     users know what to type.
+
+8. All three radio buttons in the form have name="plan". What would happen if
+   each had a different name?
+
+   Each radio would be its own group, so the user could select all three at
+   once and could not unselect them. The form would also send three separate
+   values instead of one "plan" value.
+
+9. Why do we load main.js at the end of the <body> and not in the <head>?
+   What attribute would let us load it in the head safely?
+
+   A script runs as soon as the browser reaches it. At the end of the body all
+   the HTML elements already exist, so getElementById can find them. In the
+   head they would not exist yet and would return null.
+   The defer attribute (<script src="js/main.js" defer>) runs the script only
+   after the page has been parsed, so it is safe in the head.
+
+10. Why does main.js check if (greeting) before changing the greeting?
+
+   main.js is shared by every page, but the greeting paragraph only exists on
+   the Home page. On the other pages getElementById returns null, and using
+   null.textContent would cause an error that stops the rest of the script.
+
+11. In calculateBMI(), why do we need parseFloat()? What is NaN?
+
+   An input's value is always text (a string), even in a number box.
+   parseFloat() converts text such as "65.5" into the number 65.5 so that we
+   can do maths with it. NaN means "Not a Number": it is the result when text
+   cannot be converted to a number, e.g. an empty box.
+
+12. What does event.preventDefault() do in the form and BMI scripts?
+    What happens if you remove it?
+
+   It cancels the browser's default action for the submit event, which is to
+   send the form and reload the page. Without it the page reloads straight
+   away, so the thank-you message or the BMI result flashes and disappears
+   (and the form data would be sent to the action address).
+
+13. Explain in your own words what navLinks.classList.toggle("open") does, and
+    how the CSS uses the result.
+
+   It adds the class "open" to the menu list if it is missing and removes it
+   if it is there, so each click switches it on or off. On small screens the
+   CSS hides .nav-links with display: none, and the rule .nav-links.open
+   { display: flex; } shows the links again only while the list has the
+   "open" class. JavaScript changes the class; CSS decides what it looks like.
+
+====================================================================
+Extension challenges completed
+  - Healthy weight range shown under the BMI result (bmi.html).
+  - Thank-you message lists the classes the member ticked (main.js).
+  - Swahili greeting under the time-of-day greeting (Home page).
+  - A fifth page, trainers.html, linked from the menu on every page.
+    (Adding it meant editing every page's header and footer, which shows why
+    copying the header into each page does not scale well.)
+  - Dark mode button that toggles a "dark" class and remembers the choice.
+  - Not moved: the BMI CSS and JavaScript stay internal on purpose, because
+    the lab requires one example of internal CSS and internal JavaScript.
