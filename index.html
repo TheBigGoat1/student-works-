@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StageFitness - the student gym at Moi University Main Campus. Affordable plans, group classes and qualified trainers.">
+  <meta name="theme-color" content="#111418">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="StageFitness | Train Hard. Study Smart.">
+  <meta property="og:description" content="The student-friendly gym at Moi University Main Campus.">
+  <title>StageFitness | Home</title>
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap">
+
+  <!-- EXTERNAL CSS: one stylesheet shared by every page of the site -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="StageFitness home"><span class="logo-mark" aria-hidden="true">SF</span><span>Stage<span class="accent">Fitness</span></span></a>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-links">&#9776; Menu</button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="classes.html">Classes</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="bmi.html">BMI Calculator</a></li>
+          <li><a href="membership.html#join" class="nav-cta">Join now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main id="main">
+
+    <!-- Hero: the big welcome banner -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <p id="greeting" class="greeting">Welcome, Comrade!</p>
+          <h1>Train Hard. <span class="highlight">Study Smart.</span></h1>
+          <p class="hero-lead">The student-friendly gym right here at Moi University Main Campus. Modern equipment, friendly trainers and prices made for a student budget.</p>
+          <div class="hero-actions">
+            <a href="membership.html" class="btn">Join Today</a>
+            <a href="classes.html" class="btn btn-outline">View timetable</a>
+          </div>
+        </div>
+
+        <ul class="hero-stats">
+          <li><strong>KSh 100</strong><span>Student day pass</span></li>
+          <li><strong>8+</strong><span>Weekly class types</span></li>
+          <li><strong>6 days</strong><span>Open every week</span></li>
+          <li><strong>5 min</strong><span>Walk from the hostels</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- INLINE CSS: a one-off style written directly on the element -->
+    <p style="background-color: #fff3cd; color: #7a5b00; text-align: center; padding: 0.9rem 1rem; margin: 0; font-weight: 600; border-bottom: 1px solid #f5e1a4;">
+      &#127881; New semester offer: your first week is FREE if you are a first-year student. Bring your admission letter!
+    </p>
+
+    <!-- Why train here: unordered list + figure -->
+    <section class="section">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">Why StageFitness</p>
+          <h2>Why train at StageFitness?</h2>
+          <p class="lead">StageFitness is a modern, affordable gym built for busy university students and staff.
+             Whether you want to lose weight, build muscle or simply beat exam stress, we have a plan for you.</p>
+          <ul class="tick-list">
+            <li>Only a 5-minute walk from the hostels</li>
+            <li>Student prices from <strong>KSh 100</strong> a day</li>
+            <li>Qualified trainers, many of them Sports Science students</li>
+            <li>Early-morning and evening sessions that fit around lectures</li>
+            <li>Clean showers and secure lockers</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="images/gym-floor.jpg" alt="Bright gym floor with exercise bikes and weight machines" width="1200" height="800">
+          <figcaption>Our main training floor</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Popular classes: three article "cards" -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Classes</p>
+          <h2>Popular classes</h2>
+          <p>All group classes are free for registered members. Pick one and train with friends.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <div class="card-media">
+              <img src="images/hiit.jpg" alt="Athlete training with heavy battle ropes" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="tag">Mon &middot; Wed &middot; Fri</span>
+              <h3>HIIT</h3>
+              <p>High-Intensity Interval Training: short bursts of hard work followed by short rests. Burns calories fast.</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media">
+              <img src="images/group-class.jpg" alt="Group of women doing floor exercises on mats" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="tag">Evenings</span>
+              <h3>Group Fitness</h3>
+              <p>Zumba, aerobics and yoga classes led by friendly instructors. Train with your friends!</p>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-media">
+              <img src="images/strength.jpg" alt="Close-up of a person lifting a loaded barbell" loading="lazy">
+            </div>
+            <div class="card-body">
+              <span class="tag">Beginners welcome</span>
+              <h3>Strength Training</h3>
+              <p>Learn safe lifting technique with free weights and machines. Beginners welcome.</p>
+            </div>
+          </article>
+        </div>
+        <a href="classes.html" class="more-link">See the full weekly timetable &rarr;</a>
+      </div>
+    </section>
+
+    <!-- Testimonials (article) and opening hours (aside) -->
+    <section class="section">
+      <div class="container two-col top">
+        <article>
+          <p class="eyebrow">Testimonials</p>
+          <h2>What our members say</h2>
+          <div class="quotes">
+            <div class="quote-card">
+              <blockquote>
+                <p>"I used to get tired walking up to the library. After one semester of HIIT at StageFitness, I jog there!"</p>
+              </blockquote>
+              <p class="quote-author">- Wanjiru, 2nd year, School of Information Sciences</p>
+            </div>
+            <div class="quote-card">
+              <blockquote>
+                <p>"The trainers are patient with beginners. The student price fits my HELB budget."</p>
+              </blockquote>
+              <p class="quote-author">- Kiprop, 3rd year, School of Engineering</p>
+            </div>
+          </div>
+        </article>
+
+        <aside class="info-box">
+          <h2>Opening hours</h2>
+          <ul class="hours">
+            <li><span>Mon - Fri</span><span><time datetime="05:30">5:30 AM</time> - <time datetime="21:30">9:30 PM</time></span></li>
+            <li><span>Saturday</span><span><time datetime="06:00">6:00 AM</time> - <time datetime="18:00">6:00 PM</time></span></li>
+            <li><span>Sunday</span><span><time datetime="14:00">2:00 PM</time> - <time datetime="18:00">6:00 PM</time></span></li>
+          </ul>
+          <p class="info-note">Closed on public holidays.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="container">
+      <div class="cta-band">
+        <div>
+          <h2>Ready to start training?</h2>
+          <p>Register online in two minutes, then activate at the front desk with your ID.</p>
+        </div>
+        <a href="membership.html#join" class="btn btn-light">Register now</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true">SF</span><span>Stage<span class="accent">Fitness</span></span></a>
+        <p>The student gym at Moi University Main Campus. Train hard, study smart.</p>
+      </div>
+      <div>
+        <h3>Visit us</h3>
+        <address>
+          Next to the Students' Centre<br>
+          Moi University Main Campus, Kesses<br>
+          Phone: <a href="tel:+254700000000">0700 000 000</a><br>
+          Email: <a href="mailto:stagefitnessmoi@gmail.com">stagefitnessmoi@gmail.com</a>
+        </address>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="classes.html">Classes &amp; timetable</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="bmi.html">BMI Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Opening hours</h3>
+        <ul class="footer-links">
+          <li>Mon - Fri: 5:30 AM - 9:30 PM</li>
+          <li>Saturday: 6:00 AM - 6:00 PM</li>
+          <li>Sunday: 2:00 PM - 6:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="copyright">&copy; <span id="year">2026</span> StageFitness, Moi University.</p>
+      <!-- INLINE JAVASCRIPT: code written inside an HTML attribute -->
+      <button type="button" class="top-btn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });">Back to top &uarr;</button>
+    </div>
+  </footer>
+
+  <!-- EXTERNAL JAVASCRIPT: loaded at the end so the HTML above already exists -->
+  <script src="js/main.js"></script>
+</body>
+</html>

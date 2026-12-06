@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StageFitness membership fees and online registration form.">
+  <meta name="theme-color" content="#111418">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="StageFitness | Membership">
+  <meta property="og:description" content="Affordable gym plans for students, staff and the community.">
+  <title>StageFitness | Membership</title>
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap">
+
+  <!-- EXTERNAL CSS: one stylesheet shared by every page of the site -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- ================= HEADER & NAVIGATION ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="StageFitness home"><span class="logo-mark" aria-hidden="true">SF</span><span>Stage<span class="accent">Fitness</span></span></a>
+
+      <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="nav-links">&#9776; Menu</button>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul id="nav-links" class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="classes.html">Classes</a></li>
+          <li><a href="membership.html" class="active" aria-current="page">Membership</a></li>
+          <li><a href="bmi.html">BMI Calculator</a></li>
+          <li><a href="#join" class="nav-cta">Join now</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main id="main">
+
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span aria-current="page">Membership</span></nav>
+        <h1>Membership</h1>
+        <p>Affordable plans for students, staff and the community.</p>
+      </div>
+    </section>
+
+    <!-- Fees table and benefits list -->
+    <section class="section">
+      <div class="container two-col">
+        <div>
+          <p class="eyebrow">Pricing</p>
+          <h2>Membership fees</h2>
+          <div class="table-wrap">
+            <table>
+              <caption>Membership fees in Kenya Shillings (KSh)</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Category</th>
+                  <th scope="col">Daily</th>
+                  <th scope="col">Monthly</th>
+                  <th scope="col">Semester</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Student</th>
+                  <td>100</td>
+                  <td>1,000</td>
+                  <!-- INLINE CSS: highlight the best-value cell -->
+                  <td style="background-color: #ffe2d3; color: #9a3412; font-weight: 700;">3,500 &#9733; Best value</td>
+                </tr>
+                <tr>
+                  <th scope="row">Staff</th>
+                  <td>200</td>
+                  <td>2,000</td>
+                  <td>7,000</td>
+                </tr>
+                <tr>
+                  <th scope="row">Community</th>
+                  <td>300</td>
+                  <td>3,000</td>
+                  <td>10,000</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 style="margin-top: 2rem;">Every membership includes</h3>
+          <ul class="tick-list">
+            <li>Full access to the gym floor</li>
+            <li>All group classes</li>
+            <li>A free fitness assessment with a trainer</li>
+            <li>Locker and shower access</li>
+          </ul>
+        </div>
+
+        <figure>
+          <img src="images/weights.jpg" alt="Man picking up a dumbbell from the weight rack" loading="lazy">
+          <figcaption>Free weights area</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Frequently asked questions: details & summary -->
+    <section class="section section-alt">
+      <div class="container faq">
+        <p class="eyebrow">FAQ</p>
+        <h2>Frequently asked questions</h2>
+        <details>
+          <summary>Can I pay with M-Pesa?</summary>
+          <p>Yes. Pay at the front desk using our M-Pesa till number, or in cash.</p>
+        </details>
+        <details>
+          <summary>I have never been to a gym. Is that OK?</summary>
+          <p>Absolutely! Every new member gets a free induction session with a trainer.</p>
+        </details>
+        <details>
+          <summary>What happens during the long holidays?</summary>
+          <p>Semester memberships can be paused during the long vacation at no cost.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- The registration form -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Register</p>
+          <h2 id="join">Membership registration form</h2>
+          <p>Fields marked <span class="required">*</span> are required.</p>
+        </div>
+
+        <div class="form-layout">
+          <div>
+            <form id="join-form" action="#" method="post">
+
+              <fieldset>
+                <legend>1. Personal details</legend>
+                <div class="form-grid">
+                  <div class="field-full">
+                    <label for="fullname">Full name <span class="required">*</span></label>
+                    <input type="text" id="fullname" name="fullname" placeholder="e.g. Faith Chebet" autocomplete="name" required>
+                  </div>
+                  <div>
+                    <label for="regno">Registration or staff number</label>
+                    <input type="text" id="regno" name="regno" placeholder="e.g. BSC/COM/0123/24">
+                  </div>
+                  <div>
+                    <label for="dob">Date of birth</label>
+                    <input type="date" id="dob" name="dob">
+                  </div>
+                  <div>
+                    <label for="email">Email address <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                  </div>
+                  <div>
+                    <label for="phone">Phone number <span class="required">*</span></label>
+                    <input type="tel" id="phone" name="phone" placeholder="07XXXXXXXX" autocomplete="tel"
+                           pattern="0[17][0-9]{8}" title="10 digits starting with 07 or 01" required>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>2. Membership choice</legend>
+                <div class="form-grid">
+                  <div>
+                    <label for="category">Category <span class="required">*</span></label>
+                    <select id="category" name="category" required>
+                      <option value="">-- Select one --</option>
+                      <option value="Student">Student</option>
+                      <option value="Staff">Staff</option>
+                      <option value="Community">Community</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label for="start">Preferred start date</label>
+                    <input type="date" id="start" name="start">
+                  </div>
+                </div>
+
+                <fieldset class="choice-group">
+                  <legend>Plan <span class="required">*</span></legend>
+                  <label><input type="radio" name="plan" value="Daily" required> Daily</label>
+                  <label><input type="radio" name="plan" value="Monthly"> Monthly</label>
+                  <label><input type="radio" name="plan" value="Semester"> Semester</label>
+                </fieldset>
+
+                <fieldset class="choice-group">
+                  <legend>Classes you are interested in</legend>
+                  <label><input type="checkbox" name="interests" value="HIIT"> HIIT</label>
+                  <label><input type="checkbox" name="interests" value="Spinning"> Spinning</label>
+                  <label><input type="checkbox" name="interests" value="Zumba"> Zumba</label>
+                  <label><input type="checkbox" name="interests" value="Strength"> Strength</label>
+                  <label><input type="checkbox" name="interests" value="Yoga"> Yoga</label>
+                  <label><input type="checkbox" name="interests" value="Boxing"> Boxing</label>
+                </fieldset>
+              </fieldset>
+
+              <fieldset>
+                <legend>3. Health and goals</legend>
+                <div class="form-grid">
+                  <div>
+                    <label for="days">Training days per week</label>
+                    <input type="number" id="days" name="days" min="1" max="7" value="3">
+                  </div>
+                  <div>
+                    <label for="level">Current fitness level</label>
+                    <select id="level" name="level">
+                      <option value="Beginner">Beginner</option>
+                      <option value="Intermediate">Intermediate</option>
+                      <option value="Advanced">Advanced</option>
+                    </select>
+                  </div>
+                  <div class="field-full">
+                    <label for="health">Any health conditions or injuries our trainers should know about?</label>
+                    <textarea id="health" name="health" rows="4" placeholder="e.g. asthma, knee injury"></textarea>
+                  </div>
+                </div>
+              </fieldset>
+
+              <label class="agree">
+                <input type="checkbox" name="agree" required>
+                <span>I agree to follow the StageFitness gym rules. <span class="required">*</span></span>
+              </label>
+
+              <div class="form-buttons">
+                <button type="submit" class="btn">Submit registration</button>
+                <button type="reset" class="btn btn-secondary">Clear form</button>
+              </div>
+            </form>
+
+            <!-- JavaScript shows the thank-you message here -->
+            <p id="form-message" class="form-message" role="status" hidden></p>
+          </div>
+
+          <aside class="side-card">
+            <h3>What happens next?</h3>
+            <ol class="steps">
+              <li>We receive your registration.</li>
+              <li>Visit the front desk with your student or staff ID.</li>
+              <li>Pay by M-Pesa or cash to activate.</li>
+              <li>Book your free induction with a trainer.</li>
+            </ol>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true">SF</span><span>Stage<span class="accent">Fitness</span></span></a>
+        <p>The student gym at Moi University Main Campus. Train hard, study smart.</p>
+      </div>
+      <div>
+        <h3>Visit us</h3>
+        <address>
+          Next to the Students' Centre<br>
+          Moi University Main Campus, Kesses<br>
+          Phone: <a href="tel:+254700000000">0700 000 000</a><br>
+          Email: <a href="mailto:stagefitnessmoi@gmail.com">stagefitnessmoi@gmail.com</a>
+        </address>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="classes.html">Classes &amp; timetable</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="bmi.html">BMI Calculator</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Opening hours</h3>
+        <ul class="footer-links">
+          <li>Mon - Fri: 5:30 AM - 9:30 PM</li>
+          <li>Saturday: 6:00 AM - 6:00 PM</li>
+          <li>Sunday: 2:00 PM - 6:00 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p class="copyright">&copy; <span id="year">2026</span> StageFitness, Moi University.</p>
+      <!-- INLINE JAVASCRIPT: code written inside an HTML attribute -->
+      <button type="button" class="top-btn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });">Back to top &uarr;</button>
+    </div>
+  </footer>
+
+  <!-- EXTERNAL JAVASCRIPT: loaded at the end so the HTML above already exists -->
+  <script src="js/main.js"></script>
+</body>
+</html>
