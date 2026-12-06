@@ -49,4 +49,4 @@ The site is static. On Vercel, import the repository with **Framework preset: Ot
 
 ## Credits
 
-Photos from Unsplash, used under the Unsplash License. StageFitness, its prices, staff and testimonials are fictional.
+Photos from Unsplash, used under the Unsplash License. Trainer portraits by 150 Billi (`trainer-brian.jpg`), Sarah Cervantes (`trainer-mercy.jpg`) and Amanjam Joshua (`trainer-kevin.jpg`); the trainer names are fictional. StageFitness, its prices, staff and testimonials are fictional.

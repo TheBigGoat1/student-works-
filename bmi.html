@@ -100,6 +100,9 @@
       border-radius: var(--radius-sm);
       margin-top: 1.5rem;
     }
+
+    .bmi-photo { margin-top: 1.5rem; }
+    .bmi-photo img { height: 220px; object-fit: cover; box-shadow: none; }
   </style>
 </head>
 <body>
@@ -131,7 +134,7 @@
   <!-- ================= MAIN CONTENT ================= -->
   <main id="main">
 
-    <section class="page-banner">
+    <section class="page-banner banner-bmi">
       <div class="container">
         <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> / <span aria-current="page">BMI Calculator</span></nav>
         <h1>BMI Calculator</h1>
@@ -160,14 +163,18 @@
           </form>
 
           <p id="bmi-result" class="result" aria-live="polite">Your result will appear here.</p>
+
+          <figure class="bmi-photo">
+            <img src="images/core.jpg" alt="Woman doing sit-ups on a mat beside a large window" loading="lazy">
+            <figcaption>A trainer can help you set a healthy, realistic goal.</figcaption>
+          </figure>
         </div>
 
         <!-- Explanation and category table -->
         <div class="bmi-info">
           <p class="eyebrow">How it works</p>
           <h2>What is BMI?</h2>
-          <p>Body Mass Index (BMI) compares your weight with your height. It is a quick way to check
-             whether your weight is in a healthy range for your height.</p>
+          <p>BMI compares your weight with your height.</p>
           <p class="formula">BMI = weight (kg) &divide; height (m)<sup>2</sup></p>
 
           <table class="bmi-table">
@@ -198,9 +205,7 @@
             </tbody>
           </table>
 
-          <p class="note"><strong>Note:</strong> BMI is a quick screening tool, not a diagnosis. It cannot tell muscle
-             from fat, so a muscular athlete may score as "overweight". For personal advice, talk to a
-             StageFitness trainer or the University Health Centre.</p>
+          <p class="note"><strong>Note:</strong> BMI is a quick check, not a diagnosis.</p>
         </div>
       </div>
     </section>
@@ -212,7 +217,7 @@
     <div class="container footer-grid">
       <div class="footer-brand">
         <a href="index.html" class="logo"><span class="logo-mark" aria-hidden="true">SF</span><span>Stage<span class="accent">Fitness</span></span></a>
-        <p>The student gym at Moi University Main Campus. Train hard, study smart.</p>
+        <p>Train hard. Study smart.</p>
       </div>
       <div>
         <h3>Visit us</h3>
